@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "picoedge")(type "KiCad")(uri "/home/cbayly/PiPico/Hardware/DebugBoard/pcb/footprints/picoedge.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "299-020-299-198")(type "KiCad")(uri "/home/cbayly/PiPico/Hardware/DebugBoard/pcb/libraries/299-020-299-198/KiCad/299-020-299-198.kicad_sym")(options "")(descr ""))
+)

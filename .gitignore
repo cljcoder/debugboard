@@ -1,0 +1,6 @@
+/pcb/picodebugboard/picodebugboard-backups
+/pcb/libraries
+/pcb/footprints
+/pcb/picodebugboard/production/backups
+*.FCBak
+*.3mf
